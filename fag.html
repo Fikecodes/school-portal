@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10233f">
+    <title>High School | Student Services Portal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="fag.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="portal-shell">
+        <header class="portal-header">
+            <a class="brand" href="#" data-page="dashboard" aria-label="High School portal home">
+                <span class="brand-mark"><i class="fa-solid fa-school"></i></span>
+                <span><strong>FAG</strong><small>HIGH SCHOOL PORTAL</small></span>
+            </a>
+            <nav class="desktop-nav" aria-label="Main navigation">
+                <a href="#" data-page="dashboard">Dashboard</a>
+                <a href="#" data-page="about">About</a>
+                <a href="#" data-page="contact">Contact</a>
+            </nav>
+            <div class="menu-container">
+                <button class="menu-icon" id="menuToggle" aria-expanded="false" aria-controls="navDrop">
+                    <span>Services</span><i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="dropdown" id="navDrop">
+                    <span class="menu-label">STUDENT SERVICES</span>
+                    <a href="#" data-page="dashboard"><i class="fa-solid fa-chart-pie"></i> Dashboard</a>
+                    <a href="#" data-page="student-registration"><i class="fa-solid fa-user-plus"></i> Student registration</a>
+                    <a href="#" data-page="grade-results"><i class="fa-solid fa-square-poll-vertical"></i> Grade results</a>
+                    <a href="#" data-page="academic-profile"><i class="fa-solid fa-id-card"></i> Academic profile</a>
+                    <a href="#" data-page="alumni"><i class="fa-solid fa-user-graduate"></i> Alumni</a>
+                    <a href="#" data-page="upload"><i class="fa-solid fa-cloud-arrow-up"></i> Upload documents</a>
+                </div>
+            </div>
+            <button class="mobile-menu-button" id="mobileMenuToggle" aria-label="Open navigation" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </header>
+
+        <div class="mobile-nav" id="mobileNav">
+            <a href="#" data-page="dashboard">Dashboard</a>
+            <a href="#" data-page="student-registration">Student registration</a>
+            <a href="#" data-page="grade-results">Grade results</a>
+            <a href="#" data-page="academic-profile">Academic profile</a>
+            <a href="#" data-page="alumni">Alumni</a>
+            <a href="#" data-page="upload">Upload documents</a>
+            <a href="#" data-page="about">About</a>
+            <a href="#" data-page="contact">Contact</a>
+        </div>
+
+        <main class="portal-main">
+            <section class="page active-page" id="dashboard">
+                <div class="hero-panel animate-fade-up relative overflow-hidden rounded-3xl">
+                    <div class="hero-copy">
+                        <span class="eyebrow"><i class="fa-solid fa-sparkles"></i> YOUR SCHOOL, CONNECTED</span>
+                        <h1>Welcome to your<br><span>school portal.</span></h1>
+                        <p>One place for student registration, academic records, grade results, and alumni services.</p>
+                        <button class="primary-button" data-page="student-registration">Start registration <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    <div class="hero-art" aria-hidden="true">
+                        <div class="orbit orbit-one"></div>
+                        <div class="orbit orbit-two"></div>
+                        <div class="hero-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <span class="float-badge badge-top"><i class="fa-solid fa-book-open"></i></span>
+                        <span class="float-badge badge-bottom"><i class="fa-solid fa-star"></i></span>
+                    </div>
+                </div>
+
+                <div class="section-heading">
+                    <div><span class="eyebrow">PORTAL OVERVIEW</span><h2>Explore services</h2></div>
+                    <p>Choose a service to get started.</p>
+                </div>
+                <div class="service-grid grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
+                    <button class="service-card text-left transition-all" data-page="student-registration">
+                        <span class="service-icon icon-blue"><i class="fa-solid fa-user-plus"></i></span>
+                        <span class="service-title">Student registration</span>
+                        <span class="service-description">Register for Grade 9–12 and provide your student details.</span>
+                        <span class="card-link">Open service <i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
+                    <button class="service-card text-left transition-all" data-page="grade-results">
+                        <span class="service-icon icon-orange"><i class="fa-solid fa-square-poll-vertical"></i></span>
+                        <span class="service-title">Grade results</span>
+                        <span class="service-description">Submit a request to check your grade and exam results.</span>
+                        <span class="card-link">Open service <i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
+                    <button class="service-card text-left transition-all" data-page="academic-profile">
+                        <span class="service-icon icon-purple"><i class="fa-solid fa-id-card"></i></span>
+                        <span class="service-title">Academic profile</span>
+                        <span class="service-description">Request or update your academic profile and records.</span>
+                        <span class="card-link">Open service <i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
+                    <button class="service-card text-left transition-all" data-page="alumni">
+                        <span class="service-icon icon-green"><i class="fa-solid fa-user-graduate"></i></span>
+                        <span class="service-title">Alumni</span>
+                        <span class="service-description">Reconnect with the school and request past records.</span>
+                        <span class="card-link">Open service <i class="fa-solid fa-arrow-right"></i></span>
+                    </button>
+                </div>
+
+                <div class="dashboard-bottom">
+                    <div class="welcome-card">
+                        <span class="welcome-symbol"><i class="fa-solid fa-lightbulb"></i></span>
+                        <div><h3>Need help with a request?</h3><p>Our registrar team can help you find the right service.</p></div>
+                        <button class="text-button" data-page="contact">Contact us <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                    <div class="quick-link-card">
+                        <span class="eyebrow">QUICK ACCESS</span>
+                        <button data-page="upload"><i class="fa-solid fa-cloud-arrow-up"></i> Upload a document <i class="fa-solid fa-arrow-right"></i></button>
+                        <button data-page="about"><i class="fa-solid fa-circle-info"></i> About this portal <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page" id="student-registration">
+                <div class="page-heading"><span class="eyebrow">STUDENT SERVICES</span><h1>Student registration</h1><p>Complete the form to register for the upcoming school year.</p></div>
+                <div class="form-card">
+                    <h2><i class="fa-solid fa-user-plus"></i> Student information</h2>
+                    <form action="/submit" method="POST">
+                        <div class="form-grid">
+                            <label>Full name<input type="text" name="fullName" placeholder="Enter your full name" required></label>
+                            <label>Password<input type="password" name="password" placeholder="Create a password" required></label>
+                            <label>Gender<select name="gender" required><option value="" disabled selected>Select gender</option><option>Female</option><option>Male</option><option>Prefer not to say</option></select></label>
+                            <label>Grade<select name="grade" required><option value="" disabled selected>Select your grade</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option></select></label>
+                            <label>Nationality<input type="text" name="nationality" placeholder="Enter your nationality" required></label>
+                            <label>Region<input type="text" name="region" placeholder="Enter your region" required></label>
+                            <label>Zone<input type="text" name="zone" placeholder="Enter your zone"></label>
+                            <label>Woreda<input type="text" name="woreda" placeholder="Enter your woreda"></label>
+                            <label>Kebele<input type="text" name="kebele" placeholder="Enter your kebele"></label>
+                            <label>Phone number<input type="tel" name="phone" placeholder="Enter your phone number"></label>
+                        </div>
+                        <button type="submit" class="primary-button">Submit registration <i class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="page" id="grade-results">
+                <div class="page-heading"><span class="eyebrow">STUDENT SERVICES</span><h1>Grade results</h1><p>Enter your details to request access to your grade results.</p></div>
+                <div class="form-card narrow-card">
+                    <h2><i class="fa-solid fa-square-poll-vertical"></i> Results request</h2>
+                    <form action="/submit" method="POST">
+                        <label>Student full name<input type="text" name="fullName" placeholder="Enter your full name" required></label>
+                        <label>Student ID<input type="text" name="studentId" placeholder="Enter your student ID" required></label>
+                        <label>Grade<select name="grade" required><option value="" disabled selected>Select your grade</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option></select></label>
+                        <label>Academic year<input type="text" name="academicYear" placeholder="e.g. 2025/2026" required></label>
+                        <button type="submit" class="primary-button">Request results <i class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="page" id="academic-profile">
+                <div class="page-heading"><span class="eyebrow">STUDENT SERVICES</span><h1>Academic profile</h1><p>Request a profile update or a copy of your academic records.</p></div>
+                <div class="form-card narrow-card">
+                    <h2><i class="fa-solid fa-id-card"></i> Academic profile request</h2>
+                    <form action="/submit" method="POST">
+                        <label>Full name<input type="text" name="fullName" placeholder="Enter your full name" required></label>
+                        <label>Student ID<input type="text" name="studentId" placeholder="Enter your student ID"></label>
+                        <label>Email address<input type="email" name="email" placeholder="you@example.com" required></label>
+                        <label>Request type<select name="requestType" required><option value="" disabled selected>Select a request</option><option>Update academic profile</option><option>Request transcript</option><option>Request enrollment letter</option><option>Other academic record</option></select></label>
+                        <label>Additional details<textarea name="details" rows="3" placeholder="Tell us what you need"></textarea></label>
+                        <button type="submit" class="primary-button">Submit request <i class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="page" id="alumni">
+                <div class="page-heading"><span class="eyebrow">STAY CONNECTED</span><h1>Alumni services</h1><p>Keep in touch with your school community and request past records.</p></div>
+                <div class="form-card narrow-card">
+                    <h2><i class="fa-solid fa-user-graduate"></i> Alumni request</h2>
+                    <form action="/submit" method="POST">
+                        <label>Full name<input type="text" name="fullName" placeholder="Name used while attending" required></label>
+                        <label>Graduation year<input type="number" name="graduationYear" min="1950" max="2099" placeholder="e.g. 2020" required></label>
+                        <label>Email address<input type="email" name="email" placeholder="you@example.com" required></label>
+                        <label>How can we help?<select name="requestType" required><option value="" disabled selected>Select a service</option><option>Update alumni contact details</option><option>Request past academic records</option><option>Reconnect with the school</option><option>Other</option></select></label>
+                        <label>Message<textarea name="message" rows="3" placeholder="Share any helpful details"></textarea></label>
+                        <button type="submit" class="primary-button">Send alumni request <i class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="page" id="upload">
+                <div class="page-heading"><span class="eyebrow">DOCUMENT SERVICES</span><h1>Upload documents</h1><p>Choose a file to prepare it for your registrar request.</p></div>
+                <div class="form-card narrow-card">
+                    <h2><i class="fa-solid fa-cloud-arrow-up"></i> Document upload</h2>
+                    <form action="/submit" method="POST" enctype="multipart/form-data">
+                        <label>Document type<select name="documentType" required><option value="" disabled selected>Select document type</option><option>Student registration document</option><option>Academic record</option><option>Alumni document</option><option>Other</option></select></label>
+                        <label class="upload-field">Select a file<input type="file" id="documentUpload" name="document" required><span id="fileName">PDF, JPG, or PNG</span></label>
+                        <button type="submit" class="primary-button">Prepare upload <i class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </section>
+
+            <section class="page info-panel" id="about">
+                <span class="eyebrow">ABOUT THE SCHOOL</span><h1>Learning, growing, and moving forward.</h1>
+                <p>High School has proudly served the community by providing quality education and shaping generations of successful students. Our mission is to foster academic excellence, discipline, and innovation while preparing students for future challenges.</p>
+                <h2>About this portal</h2><p>This digital portal helps students, academic staff, and alumni access registrar services, including registration, grade results, academic records, and document requests.</p>
+                <button class="primary-button" data-page="dashboard">Explore services <i class="fa-solid fa-arrow-right"></i></button>
+            </section>
+
+            <section class="page info-panel contact-panel" id="contact">
+                <span class="eyebrow">WE'RE HERE TO HELP</span><h1>Contact the registrar</h1><p>Reach out for help with registration, records, or alumni services.</p>
+                <div class="contact-grid">
+                    <a href="tel:+215911111111"><i class="fa-solid fa-phone"></i><span><strong>Phone</strong>+215911111111</span></a>
+                    <a href="mailto:fagteamincommunity@gmail.com"><i class="fa-solid fa-envelope"></i><span><strong>Email</strong>fagteamincommunity@gmail.com</span></a>
+                    <div><i class="fa-solid fa-location-dot"></i><span><strong>Location</strong>Ethiopia</span></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="portal-footer"><span>© High School Student Services Portal</span><span>Developed by the FAG team</span></footer>
+    </div>
+    <script src="fag.js"></script>
+</body>
+
+</html>
